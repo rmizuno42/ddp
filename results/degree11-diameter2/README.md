@@ -2,6 +2,10 @@
 
 A simple **11-regular** graph on **108 vertices** with **594 edges** and diameter **exactly 2**. This construction gives $N(11,2)\ge108$. On 2026-11-26 the published table listed 106 vertices for this cell. The Moore bound is 122. [Comellas’s table](https://web.mat.upc.edu/francesc.comellas/delta-d/table_degree_diameter.html) · [Dated comparison](../../verification/table-cell-2026-11-26-degree11-diameter2.json)
 
+## Summary
+
+A simple 11-regular graph on 108 vertices with 594 edges and diameter exactly 2. It consists of 17 fixed vertices and thirteen fibres of seven vertices indexed by Z_7: seven centre fibres and three pairs of outer fibres. The fixed vertices induce a 4-regular graph, and each is joined to all seven vertices of one centre fibre. The centre fibres are joined to one another by equal-coordinate matchings, and to the outer fibres by shifted matchings at the scales 1, 2 and 4 modulo 7. The two fibres of each outer pair are joined by the shifts 0, 3, 5 and 6. Translating every fibre coordinate by 1 is an automorphism that fixes the 17 vertices; the full automorphism group has order 252 (C6 × AGL(1,7)). It was found by a restricted computer search over candidate fixed parts and shift patterns for the outer pairs.
+
 ![All 108 vertices and 594 edges. Thirteen seven-point fibres surround the 17 fixed vertices. The inset labels the fixed subgraph.](figures/n112_108_symmetry.png)
 
 One clock step takes coordinate $x$ to $x+1$ in each of the thirteen fibres. The 91 moving vertices and the 441 edges between them turn through $360^\circ/7$. The 17 purple vertices retain their individual positions. The seven hollow markers trace one centre fibre. The left drawing contains every edge exactly once. The inset repeats just the 34 edges between fixed vertices. [Vector drawing (SVG)](figures/n112_108_symmetry.svg) · [Print PDF](figures/n112_108_symmetry.pdf)

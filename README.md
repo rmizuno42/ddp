@@ -193,11 +193,17 @@ hyperplanes, and their translates by a common vector, cover $\mathbb F_q^s$.
 
 ### (11,2): 108 vertices — added 2026-11-26
 
-Seventeen vertices induce a 4-regular graph. Each is joined to a whole
-seven-point centre fibre. Three pairs of outer fibres use the same matching
-rule at the scales 1, 2 and 4 modulo 7. Every nonadjacent pair has at least
-one common neighbour, giving diameter exactly 2. [Construction, symmetry
-figures and verification](results/degree11-diameter2/).
+A simple 11-regular graph on 108 vertices with 594 edges and diameter exactly 2. It
+consists of 17 fixed vertices and thirteen fibres of seven vertices indexed by Z_7:
+seven centre fibres and three pairs of outer fibres. The fixed vertices induce a
+4-regular graph, and each is joined to all seven vertices of one centre fibre. The
+centre fibres are joined to one another by equal-coordinate matchings, and to the
+outer fibres by shifted matchings at the scales 1, 2 and 4 modulo 7. The two fibres
+of each outer pair are joined by the shifts 0, 3, 5 and 6. Translating every fibre
+coordinate by 1 is an automorphism that fixes the 17 vertices; the full automorphism
+group has order 252 (C6 × AGL(1,7)). It was found by a restricted computer search
+over candidate fixed parts and shift patterns for the outer pairs.
+[Construction, symmetry figures and verification](results/degree11-diameter2/).
 
 ### (6,3): 126 vertices — added 2026-11-10
 
